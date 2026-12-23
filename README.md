@@ -1,50 +1,42 @@
-# Hi 👋 I'm Saravanan S
+# Hi 👋 I’m Saravanan S
 
-## 🚀 Frontend Developer | React.js Developer
+## 🚀 Full Stack Software Engineer | React.js & .NET
 
-Frontend Developer with **4+ years of experience** in building responsive and scalable web applications using **React.js, Next.js, TypeScript, JavaScript, HTML5, and CSS3**.
-
----
+Software Engineer with 3.9 years of experience building responsive and scalable web applications with React.js, Next.js and TypeScript, with working knowledge of C# and ASP.NET Core Web API.
 
 ## 👨‍💻 About Me
 
-- 💼 Frontend Developer
-- ⚛️ React.js & Next.js Developer
-- 🌱 Currently learning AI-assisted development with Claude Code
+- 💼 Full Stack Software Engineer (React | .NET)
+- ⚛️ Strongest in React.js, Next.js and TypeScript
+- 🤖 AI-assisted development with Claude Code and GitHub Copilot
+- 🌱 Currently learning Azure, Docker, Node.js and Terraform
 - 📍 Chennai, Tamil Nadu, India
-- 🚀 Open to React.js & Frontend Developer opportunities
-
----
+- 🚀 Open to Full Stack (React + .NET) and Frontend opportunities
 
 ## 🛠️ Tech Stack
 
-- React.js
-- Next.js
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-- Redux
-- Tailwind CSS
-- Material UI
-- REST APIs
-- Git
-- GitHub
+**Frontend:** React.js, Next.js, React Native, TypeScript, JavaScript, HTML5, CSS3, Redux Toolkit, Tailwind CSS, Material UI
 
----
+**Backend:** C#, .NET, ASP.NET Core Web API, Entity Framework Core, REST APIs, JWT, Swagger
 
-## 🌐 Portfolio
+**Database:** SQL Server, PostgreSQL
 
-https://saravananshankar98.github.io/portfolio/
+**Testing:** Jest, Vitest, xUnit
 
----
+**Tools:** Git, GitHub, Jira, Postman, VS Code
 
-## 💼 LinkedIn
+## 📌 Featured Projects
 
-[https://www.linkedin.com/in/saravanan-s-aa257124a/](https://www.linkedin.com/in/saravanan-s-frontend-engineer/)
+### [StockFlow](https://github.com/Saravananshankar98/StockFlow)
+Full stack inventory management app with role-based access, purchase and sales workflows, a stock ledger and a dashboard. Built with AI-assisted development.
+`ASP.NET Core` `EF Core` `React` `TypeScript` `RTK Query` `MUI`
 
----
+### [MoneyFlow](https://github.com/Saravananshankar98/MoneyFlow)
+Local-first personal finance tracker with accounts, budgets, recurring transactions and monthly reports.
+`React Native` `Expo` `TypeScript`
 
-## 📫 Contact
+## 🌐 Connect
 
-📧 Email: saravananvijay005@gmail.com
+- **Portfolio:** https://saravananshankar98.github.io/portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/saravanan-s-frontend-engineer/
+- **Email:** saravananvijay005@gmail.com
